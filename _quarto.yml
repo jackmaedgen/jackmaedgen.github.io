@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: docs
+  resources: [Maedgen_CV.pdf]
+
+website:
+  title: Jack Maedgen
+  search: false
+  navbar:
+    left:
+      - text: About
+        href: website.qmd
+      - research.qmd
+      - text: CV
+        href: Maedgen_CV.pdf
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    grid:
+      body-width: 802px

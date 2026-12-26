@@ -1,0 +1,27 @@
+---
+pagetitle: About
+output-file: index.html
+editor: source
+---
+
+:::: {.profile}
+
+::: {.portrait}
+
+![](<Jack Maedgen.jpg>){fig-alt="Jack Maedgen"}
+
+[Contact me](mailto:jackmaedgen@berkeley.edu)
+
+:::
+
+::: {.bio}
+
+# Jack Maedgen
+
+Hello! I'm a PhD Student in the Department of Political Science at the University of California, Berkeley, where I study American politics, quantitative methods and formal theory.
+
+I research and write about Congress, parties, and the separation of powers. My research has been published in the Quarterly Journal of Political Science and Political Research Quarterly. I have BA in Government and History from the University of Texas. Before becoming a PhD student, I spent a year working as a Pre-Doctoral Fellow at the Berkeley Center for the Study of American Democracy.
+
+:::
+
+::::
